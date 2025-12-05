@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title> Vending Machine</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="machine">
+
+<h1 class="title"> Vending Machine</h1>
+
+<div class="items">
+  <div class="item" onclick="selectItem('Chips', 1.00)">
+    <img src="https://i.imgur.com/q3CoC1r.jpeg" alt="">
+    <span>Chips</span>
+    <small>₪1.00</small>
+  </div>
+
+  <div class="item" onclick="selectItem('Chocolate', 1.50)">
+    <img src="https://i.imgur.com/103YV4x.jpeg" alt="">
+    <span>Chocolate</span>
+    <small>₪1.50</small>
+  </div>
+
+  <div class="item" onclick="selectItem('Soda', 2.00)">
+    <img src="https://i.imgur.com/cHEvrhA.jpeg" alt="">
+    <span>Soda</span>
+    <small>₪2.00</small>
+  </div>
+
+  <!-- 3 منتجات جديدة -->
+  <div class="item" onclick="selectItem('Water', 0.75)">
+    <img src="https://i.imgur.com/HnB3Ae1.jpeg" alt="">
+    <span>Water Bottle</span>
+    <small>₪2.50</small>
+  </div>
+
+  <div class="item" onclick="selectItem('Juice', 1.80)">
+    <img src="https://i.imgur.com/81vLPqs.png" alt="">
+    <span>Juice</span>
+    <small>₪3.00</small>
+  </div>
+
+  <div class="item" onclick="selectItem('Cookies', 1.20)">
+    <img src="https://i.imgur.com/YgmpqBt.png" alt="">
+    <span>Cookies</span>
+    <small>₪4.00</small>
+  </div>
+</div>
+
+<div class="screen" id="screen">State: IDLE</div>
+
+<!-- قسم الدفع العادي بدون بطاقة 3D -->
+<div class="card-box">
+  <input type="text" id="cardNum" placeholder="Card Number">
+  <input type="password" id="cvv" placeholder="CVV">
+  <button onclick="pay()">Pay Now</button>
+  <button class="reset" onclick="resetMachine()">Reset</button>
+</div>
+
+<div class="dispense" id="dispense">✔ Dispensing item...</div>
+
+<!-- حقوق الملكية -->
+<div style="text-align:center; margin-top:25px; color:#fff; font-size:14px;">
+    © 2025 All rights reserved.
+     Project by  SHIMAA, DOAA, MASA🔥🦾
+</div>
+
+</div>
+
+<script src="app.js"></script>
+</body>
+</html>
+
+
